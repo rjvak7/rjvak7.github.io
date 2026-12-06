@@ -60,7 +60,8 @@ test("publications and students have dedicated pages", async () => {
     /DBLP|section-label|Complete publication list/,
   );
   assert.match(publications, /import \{ publications \} from "\.\/data"/);
-  assert.match(group, /Students and collaborators/);
+  assert.match(group, /<h1 className="group-title">Group<\/h1>/);
+  assert.match(group, /<h2>Students<\/h2>/);
   assert.match(group, /Young In Kim/);
   assert.match(group, /user=_-xgkHEAAAAJ/);
   assert.match(group, /young-in-kim\.png/);

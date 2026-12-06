@@ -75,8 +75,16 @@ export default function GroupPage() {
 
       <main className="group section-block subpage-main">
         <div className="section-container group-inner">
-          <p className="section-label">Group</p>
-          <h1>Students and collaborators</h1>
+          <h1 className="group-title">Group</h1>
+          <figure className="group-celebration">
+            <img
+              src="/group/young-defense-updated.jpg"
+              alt="Research group gathered for a celebration of Young's successful defense"
+              width="3593"
+              height="2596"
+            />
+          </figure>
+          <h2>Students</h2>
           <div className="group-grid">
             {groupMembers.map((member, index) => (
               <article className="member-card" key={`${member.name}-${index}`}>
