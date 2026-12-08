@@ -46,7 +46,7 @@ export default function SiteHeader({
           <Link className="wordmark" href="/" aria-label="Rajiv Khanna, home">
             Rajiv Khanna
           </Link>
-          <p className="header-role">Assistant Professor, Dept of CS</p>
+          <p className="header-role">Assistant Professor, Dept of CS, Purdue University</p>
           <div className="header-profiles" aria-label="Research profiles">
             <a
               href="https://scholar.google.com/citations?user=523w4w8AAAAJ&hl=en"
@@ -86,10 +86,10 @@ export default function SiteHeader({
         </div>
         <figure className="header-portrait">
           <img
-            src="/rajiv-khanna.jpg"
-            alt="Rajiv Khanna smiling against a light background"
-            width="800"
-            height="450"
+            src="/rajiv-khanna-header.jpeg"
+            alt="Rajiv Khanna smiling with a child in front of pink flowers"
+            width="653"
+            height="468"
           />
         </figure>
       </div>

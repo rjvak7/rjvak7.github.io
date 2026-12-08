@@ -181,16 +181,18 @@ a:focus-visible {
   flex-shrink: 0;
   width: 180px;
   margin: 0;
-  padding: 0 6px 6px 0;
-  border-right: 5px solid var(--blue);
-  border-bottom: 5px solid var(--blue);
+  padding: 0;
+  border: 0;
+  box-shadow: none;
 }
 
 .header-portrait img {
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid var(--line);
+  border-radius: 10px;
+  border: 0;
+  box-shadow: none;
 }
 
 .section-nav {
