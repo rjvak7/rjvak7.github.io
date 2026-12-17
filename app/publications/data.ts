@@ -1,5 +1,12 @@
 // Generated from origin/master:pubs.html. Edit that source or this array when adding publications.
 export const publications = [
+  {
+    "year": "2027",
+    "venue": "ICLR 2027",
+    "title": "Unmerge: Efficient Machine Unlearning via Task Arithmetic",
+    "authors": "Haoran Tang, Andrew Tan, Rajiv Khanna",
+    "href": "https://arxiv.org/abs/2609.38895"
+  },
    {
     "year": "2026",
     "venue": "Neurips 2026",
